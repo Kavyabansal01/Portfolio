@@ -1,0 +1,272 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavya Bansal | Software Engineer</title>
+    <meta name="description" content="Portfolio of Kavya Bansal, software engineer working with Python, FastAPI, Django and machine learning.">
+    <meta property="og:title" content="Kavya Bansal | Software Engineer">
+    <meta property="og:description" content="Projects in Python, FastAPI, Django and machine learning.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="{% static 'images/avatar.png' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+<nav id="navbar">
+    <a class="logo" href="#home">Kavya<span>.</span></a>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section id="home" class="bento">
+        <div class="tile hero">
+            <p class="eyebrow">Hi, I'm</p>
+            <h1>Kavya Bansal</h1>
+            <h2>Software Developer</h2>
+            <p>Final-year B.Tech CS student at AKGEC, building FastAPI backends and machine learning apps. Seeking a Software Developer internship.</p>
+            <div class="buttons">
+                <a class="btn" href="{% static 'pdf/Kavya_Bansal_Resume.pdf' %}" target="_blank" rel="noopener">Resume</a>
+                <a class="btn ghost" href="#contact">Let's Talk</a>
+            </div>
+        </div>
+        <div class="tile photo"><img src="{% static 'images/avatar.png' %}" alt="Kavya Bansal"></div>
+        <a class="tile w2 link" href="https://github.com/Kavyabansal01" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span><small>View profile &#8599;</small></a>
+<a class="tile w2 link" href="https://www.linkedin.com/in/kavya-bansal-3469b9337/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span><small>View profile &#8599;</small></a>
+<a class="tile w2 link" href="https://leetcode.com/u/kavyabansal01/" target="_blank" rel="noopener"><i class="fa-solid fa-code" aria-hidden="true"></i><span>LeetCode</span><small>View profile &#8599;</small></a>
+
+    </section>
+
+    <section id="about">
+        <h2 class="title">About Me</h2>
+        <div class="bento">
+            <div class="tile w4">
+                <p>I'm a computer science student who enjoys building working products. I've built an explainable resume matcher, a live IPL match predictor and an offline ledger app concept that I'm now rebuilding.</p>
+            </div>
+            <div class="tile w2 cover"><img src="{% static 'images/coverpic.png' %}" alt="Code. Build. Grow." loading="lazy"></div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2 class="title">Education &amp; Experience</h2>
+        <div class="bento">
+            <div class="tile w3">
+                <p class="when">2023 – 2027</p>
+                <h3>B.Tech, Computer Science</h3>
+                <p>Ajay Kumar Garg Engineering College (AKTU), Ghaziabad</p>
+            </div>
+            <div class="tile w3">
+                <p class="when">Virtual job simulation · 3 hours</p>
+                <h3>Data Analytics, Deloitte via Forage</h3>
+                <p>Analysed structured business datasets with Python and Pandas and delivered recommendations.</p>
+            </div>
+            <div class="tile w3">
+                <h3>Certifications</h3>
+                <ul class="list">
+                    <li>The Complete 2024 Web Development Bootcamp, Udemy (Nov 2024)</li>
+                    <li>Introduction to Generative AI Studio, Simplilearn (Jan 2026)</li>
+                    <li>Intro to Prompt Engineering with GitHub Copilot, Simplilearn (Jan 2026)</li>
+                </ul>
+            </div>
+            <div class="tile w3">
+                <h3>Activities</h3>
+                <ul class="list">
+                    <li>Student Head, VE Cell: led Entrepreneurship Cell events for 300+ participants</li>
+                    <li>Volunteer: helped organise a 3-day international academic workshop on UHV</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="title">Skills</h2>
+        <div class="bento">
+<div class="tile w2">
+                <h3 class="poppins">Languages</h3>
+                <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Java (DSA)</span>
+                <span class="tag">C/C++</span><span class="tag">SQL</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+            </div>
+<div class="tile w2">
+                <h3 class="poppins">Backend</h3>
+                <span class="tag">FastAPI</span><span class="tag">Django</span><span class="tag">REST APIs</span><span class="tag">Pydantic</span>
+                <span class="tag">SQLite</span><span class="tag">Docker</span>
+            </div>
+<div class="tile w2">
+                <h3 class="poppins">ML &amp; Data</h3>
+                <span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">Streamlit</span>
+                <span class="tag">Power BI</span>
+            </div>
+<div class="tile w3">
+                <h3 class="poppins">Mobile &amp; Tools</h3>
+                <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span><span class="tag">VS Code</span><span class="tag">Android Studio</span><span class="tag">React Native</span><span class="tag">Expo</span>
+            </div>
+<div class="tile w3">
+                <h3 class="poppins">Core CS</h3>
+                <span class="tag">Data Structures &amp; Algorithms</span><span class="tag">OOP</span>
+                <span class="tag">Problem Solving</span><span class="tag">SDLC</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="title">Projects</h2>
+        <div class="bento">
+<article class="tile p-big">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">AI / NLP</span>
+                </div>
+                <img class="shot" src="{% static 'images/resumematch.png' %}" alt="ResumeMatch AI input and scan output screen" loading="lazy">
+                <h3 class="poppins">ResumeMatch AI</h3>
+                <p class="t-white poppins">Matches a resume to a job description, with a semantic score, per-section breakdown and skills gap analysis.</p>
+                <ul class="tags">
+                    <li>FastAPI</li><li>Sentence-Transformers</li><li>SQLAlchemy</li><li>Docker</li><li>JavaScript</li><li>Chart.js</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://github.com/Kavyabansal01/ResumeMatch.ai" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://resumematch-ai-1-dpvz.onrender.com/" target="_blank" rel="noopener" class="btn live poppins"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                </div>
+            </article>
+<article class="tile p-mid">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-baseball-bat-ball" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">Machine Learning</span>
+                </div>
+                <h3 class="poppins">IPL Prediction &amp; Player Analyser</h3>
+                <p class="t-white poppins">A Streamlit dashboard to analyse player form, compare players and predict match winners. Random Forest model with 78% accuracy, using 15+ features from 8000+ match records.</p>
+                <ul class="tags">
+                    <li>Python</li><li>Streamlit</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://github.com/Kavyabansal01/IPL-Prediction-and-Player-performance-Analyser" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://ipl-prediction-and-player-performance-analyser-vsfrhbpc36muotr.streamlit.app/" target="_blank" rel="noopener" class="btn live poppins"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                </div>
+            </article>
+<article class="tile p-mid">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">Full Stack</span>
+                </div>
+                <h3 class="poppins">Instant Mechanic Dashboard</h3>
+                <p class="t-white poppins">A vehicle service operations dashboard with real-time job updates, analytics charts and a searchable bookings table.</p>
+                <ul class="tags">
+                    <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Express</li><li>SQLite</li><li>Recharts</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://github.com/Kavyabansal01/instant-mechanic-live-dashboard" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://instant-mechanic-live-dashboard-kappa.vercel.app/" target="_blank" rel="noopener" class="btn live poppins"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                </div>
+            </article>
+<article class="tile p-small">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">Data Analysis</span>
+                </div>
+                <h3 class="poppins">Crypto Sentiment Analysis</h3>
+                <p class="t-white poppins">Studies how trader behaviour and profitability change with the Fear &amp; Greed Index, using KMeans to group traders.</p>
+                <ul class="tags">
+                    <li>Python</li><li>Pandas</li><li>Scikit-learn</li><li>Streamlit</li><li>Plotly</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://github.com/Kavyabansal01/crypto-sentiment-analysis" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </article>
+<article class="tile p-small">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">EdTech</span>
+                </div>
+                <h3 class="poppins">Solvix</h3>
+                <p class="t-white poppins">An AI-assisted adaptive learning platform for GATE CS preparation, with practice, doubt solving and a leaderboard.</p>
+                <ul class="tags">
+                    <li>Flutter</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>FastAPI</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://github.com/pranjals2004/solvix" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </article>
+<article class="tile p-small">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-droplet" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">Front End</span>
+                </div>
+                <h3 class="poppins">RaktSetu</h3>
+                <p class="t-white poppins">A website concept connecting blood donors and recipients, with registration, donation and emergency alert pages.</p>
+                <ul class="tags">
+                    <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://github.com/Kavyabansal01/RaktSetu" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </article>
+<article class="tile p-small">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></span>
+                    <span class="project-type">Mobile · Rebuilding</span>
+                </div>
+                <h3>SachaHisaab</h3>
+                <p>An offline-first ledger app concept for shopkeepers and freelancers, now being rebuilt in React Native.</p>
+                <ul class="tags"><li>React Native</li><li>SQLite</li></ul>
+                <div class="buttons"><a href="https://github.com/Kavyabansal01/SachaHisaab" target="_blank" rel="noopener" class="btn"><i class="fa-brands fa-github"></i> GitHub</a></div>
+            </article>
+
+<article class="tile p-small p-fill">
+                <div class="project-head">
+                    <span class="project-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span>
+                    <span class="project-type poppins">Web</span>
+                </div>
+                <h3 class="poppins">My Portfolio</h3>
+                <p class="t-white poppins">This portfolio website, showcasing my skills and projects in a clean, minimal design.</p>
+                <ul class="tags">
+                    <li>Django</li><li>HTML</li><li>CSS</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="title">Contact Me</h2>
+        <div class="bento">
+            <div class="tile w2">
+                <h3>Let's work together</h3>
+                <p>Send a message with the form, or reach me on <a class="inline" href="https://www.linkedin.com/in/kavya-bansal-3469b9337/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+            </div>
+            <div class="tile w4">
+                <form method="post" action="https://formspree.io/f/meakjrlk">
+                    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <div class="name form-div">
+                        <input type="text" name="name" class="poppins" placeholder="Enter Your Name" aria-label="Your name" autocomplete="name" required>
+                    </div>
+                    <div class="email form-div">
+                        <input type="email" name="email" class="poppins" placeholder="Enter Your Email" aria-label="Your email" autocomplete="email" required>
+                    </div>
+                    <div class="phone form-div">
+                        <input type="tel" name="number" class="poppins" placeholder="Enter Your Phone (optional)" aria-label="Your phone" autocomplete="tel">
+                    </div>
+                    <div class="textarea form-div">
+                        <textarea name="content" id="textarea" cols="30" rows="8" class="poppins" placeholder="Enter Message" aria-label="Your message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn poppins" id="submit">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>&copy; 2026 Kavya Bansal</footer>
+</body>
+
+</html>
