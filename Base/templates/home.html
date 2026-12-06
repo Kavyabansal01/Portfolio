@@ -5,75 +5,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kavya Bansal | Software Engineer</title>
-    <meta name="description" content="Portfolio of Kavya Bansal, software engineer working with Python, FastAPI, Django and machine learning.">
-    <meta property="og:title" content="Kavya Bansal | Software Engineer">
+    <title>Kavya Bansal | Software Developer</title>
+    <meta name="description" content="Portfolio of Kavya Bansal, a final-year B.Tech CS student building FastAPI and Django backends and machine learning apps.">
+    <meta property="og:title" content="Kavya Bansal | Software Developer">
     <meta property="og:description" content="Projects in Python, FastAPI, Django and machine learning.">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="{% static 'images/avatar.png' %}">
 
+    <script>
+        /* set the theme before the page paints, so there is no flash */
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (!t) { t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+            document.documentElement.dataset.theme = t;
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 
 <body>
-<nav id="navbar">
-    <a class="logo" href="#home">Kavya<span>.</span></a>
-    <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+<main class="wrap">
 
-<main>
-    <section id="home" class="bento">
-        <div class="tile hero">
-            <p class="eyebrow">Hi, I'm</p>
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="photo reveal"><img src="{% static 'images/avatar.png' %}" alt="Kavya Bansal"></div>
+        <div class="hero-text reveal">
+            <p class="hello">Hi, I'm</p>
             <h1>Kavya Bansal</h1>
-            <h2>Software Developer</h2>
-            <p>Final-year B.Tech CS student at AKGEC, building FastAPI backends and machine learning apps. Seeking a Software Developer internship.</p>
-            <div class="buttons">
-                <a class="btn" href="{% static 'pdf/Kavya_Bansal_Resume.pdf' %}" target="_blank" rel="noopener">Resume</a>
-                <a class="btn ghost" href="#contact">Let's Talk</a>
+            <p class="lead">Software Developer building FastAPI and Django backends and machine learning apps. Final-year B.Tech CS student, seeking an internship.</p>
+            <div class="links">
+                <a class="btn" href="{% static 'pdf/Kavya_Bansal_Resume.pdf' %}" download="Kavya_Bansal_Resume.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i> Download resume</a>
+                <a class="btn outline" href="#contact">Contact me</a>
             </div>
+            <p class="place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ghaziabad, Uttar Pradesh</p>
         </div>
-        <div class="tile photo"><img src="{% static 'images/avatar.png' %}" alt="Kavya Bansal"></div>
-        <a class="tile w2 link" href="https://github.com/Kavyabansal01" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span><small>View profile &#8599;</small></a>
-<a class="tile w2 link" href="https://www.linkedin.com/in/kavya-bansal-3469b9337/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span><small>View profile &#8599;</small></a>
-<a class="tile w2 link" href="https://leetcode.com/u/kavyabansal01/" target="_blank" rel="noopener"><i class="fa-solid fa-code" aria-hidden="true"></i><span>LeetCode</span><small>View profile &#8599;</small></a>
-
     </section>
 
+    <!-- About -->
     <section id="about">
-        <h2 class="title">About Me</h2>
-        <div class="bento">
-            <div class="tile w4">
-                <p>I'm a computer science student who enjoys building working products. I've built an explainable resume matcher, a live IPL match predictor and an offline ledger app concept that I'm now rebuilding.</p>
-            </div>
-            <div class="tile w2 cover"><img src="{% static 'images/coverpic.png' %}" alt="Code. Build. Grow." loading="lazy"></div>
+        <h2 class="title reveal">About</h2>
+        <p class="about reveal">I'm a computer science student who enjoys building working products. I've built an explainable resume matcher that shows why a resume fits a job, a live IPL match predictor, and an offline ledger app concept that I'm now rebuilding in React Native. I like turning an idea into something people can open and use.</p>
+        <div class="stats">
+            <div class="stat reveal"><strong>3</strong><span>projects with live demos</span></div>
+            <div class="stat reveal"><strong>78%</strong><span>accuracy on my IPL match model</span></div>
+            <div class="stat reveal"><strong>300+</strong><span>people reached at events I led</span></div>
         </div>
     </section>
 
+    <!-- Education -->
     <section id="education">
-        <h2 class="title">Education &amp; Experience</h2>
-        <div class="bento">
-            <div class="tile w3">
+        <h2 class="title reveal">Education &amp; Experience</h2>
+        <div class="timeline">
+            <div class="tl-item reveal">
                 <p class="when">2023 – 2027</p>
                 <h3>B.Tech, Computer Science</h3>
                 <p>Ajay Kumar Garg Engineering College (AKTU), Ghaziabad</p>
             </div>
-            <div class="tile w3">
-                <p class="when">Virtual job simulation · 3 hours</p>
-                <h3>Data Analytics, Deloitte via Forage</h3>
-                <p>Analysed structured business datasets with Python and Pandas and delivered recommendations.</p>
+            <div class="tl-item reveal">
+                <p class="when">Virtual experience · 3 hours</p>
+                <h3>Data Analytics Job Simulation</h3>
+                <p>Deloitte via Forage. Analysed structured business datasets with Python and Pandas and delivered recommendations.</p>
             </div>
-            <div class="tile w3">
+        </div>
+        <div class="two">
+            <div class="panel reveal">
                 <h3>Certifications</h3>
                 <ul class="list">
                     <li>The Complete 2024 Web Development Bootcamp, Udemy (Nov 2024)</li>
@@ -81,7 +84,7 @@
                     <li>Intro to Prompt Engineering with GitHub Copilot, Simplilearn (Jan 2026)</li>
                 </ul>
             </div>
-            <div class="tile w3">
+            <div class="panel reveal">
                 <h3>Activities</h3>
                 <ul class="list">
                     <li>Student Head, VE Cell: led Entrepreneurship Cell events for 300+ participants</li>
@@ -91,182 +94,175 @@
         </div>
     </section>
 
+    <!-- Skills -->
     <section id="skills">
-        <h2 class="title">Skills</h2>
-        <div class="bento">
-<div class="tile w2">
-                <h3 class="poppins">Languages</h3>
-                <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Java (DSA)</span>
-                <span class="tag">C/C++</span><span class="tag">SQL</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
-            </div>
-<div class="tile w2">
-                <h3 class="poppins">Backend</h3>
-                <span class="tag">FastAPI</span><span class="tag">Django</span><span class="tag">REST APIs</span><span class="tag">Pydantic</span>
-                <span class="tag">SQLite</span><span class="tag">Docker</span>
-            </div>
-<div class="tile w2">
-                <h3 class="poppins">ML &amp; Data</h3>
-                <span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">Streamlit</span>
-                <span class="tag">Power BI</span>
-            </div>
-<div class="tile w3">
-                <h3 class="poppins">Mobile &amp; Tools</h3>
-                <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span><span class="tag">VS Code</span><span class="tag">Android Studio</span><span class="tag">React Native</span><span class="tag">Expo</span>
-            </div>
-<div class="tile w3">
-                <h3 class="poppins">Core CS</h3>
-                <span class="tag">Data Structures &amp; Algorithms</span><span class="tag">OOP</span>
-                <span class="tag">Problem Solving</span><span class="tag">SDLC</span>
-            </div>
+        <h2 class="title reveal">Skills</h2>
+        <div class="skills">
+            <div class="skill reveal"><h3>Languages</h3><p class="line">The tools I think in.</p><div class="tiles"><div class="tile-ico" title="Python"><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></div><div class="tile-ico" title="JavaScript"><i class="devicon-javascript-plain" aria-hidden="true"></i><span>JavaScript</span></div><div class="tile-ico" title="Java"><i class="devicon-java-plain" aria-hidden="true"></i><span>Java</span></div><div class="tile-ico" title="C"><i class="devicon-c-plain" aria-hidden="true"></i><span>C</span></div><div class="tile-ico" title="C++"><i class="devicon-cplusplus-plain" aria-hidden="true"></i><span>C++</span></div><div class="tile-ico" title="SQL"><i class="fa-solid fa-database" aria-hidden="true"></i><span>SQL</span></div><div class="tile-ico" title="HTML5"><i class="devicon-html5-plain" aria-hidden="true"></i><span>HTML5</span></div><div class="tile-ico" title="CSS3"><i class="devicon-css3-plain" aria-hidden="true"></i><span>CSS3</span></div></div></div><div class="skill reveal"><h3>Backend</h3><p class="line">Where a request turns into an answer.</p><div class="tiles"><div class="tile-ico" title="FastAPI"><i class="devicon-fastapi-plain" aria-hidden="true"></i><span>FastAPI</span></div><div class="tile-ico" title="Django"><i class="devicon-django-plain" aria-hidden="true"></i><span>Django</span></div><div class="tile-ico" title="REST APIs"><i class="fa-solid fa-plug" aria-hidden="true"></i><span>REST APIs</span></div><div class="tile-ico" title="Pydantic"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>Pydantic</span></div><div class="tile-ico" title="SQLite"><i class="devicon-sqlite-plain" aria-hidden="true"></i><span>SQLite</span></div><div class="tile-ico" title="Docker"><i class="devicon-docker-plain" aria-hidden="true"></i><span>Docker</span></div></div></div><div class="skill reveal"><h3>ML &amp; Data</h3><p class="line">Turning raw rows into predictions.</p><div class="tiles"><div class="tile-ico" title="Scikit-learn"><i class="fa-solid fa-brain" aria-hidden="true"></i><span>Scikit-learn</span></div><div class="tile-ico" title="Pandas"><i class="devicon-pandas-plain" aria-hidden="true"></i><span>Pandas</span></div><div class="tile-ico" title="NumPy"><i class="devicon-numpy-plain" aria-hidden="true"></i><span>NumPy</span></div><div class="tile-ico" title="Streamlit"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i><span>Streamlit</span></div><div class="tile-ico" title="Power BI"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i><span>Power BI</span></div></div></div><div class="skill reveal"><h3>Mobile &amp; Tools</h3><p class="line">What keeps my work moving and shipped.</p><div class="tiles"><div class="tile-ico" title="React Native"><i class="devicon-react-original" aria-hidden="true"></i><span>React Native</span></div><div class="tile-ico" title="Expo"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i><span>Expo</span></div><div class="tile-ico" title="Git"><i class="devicon-git-plain" aria-hidden="true"></i><span>Git</span></div><div class="tile-ico" title="GitHub"><i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span></div><div class="tile-ico" title="Postman"><i class="devicon-postman-plain" aria-hidden="true"></i><span>Postman</span></div><div class="tile-ico" title="VS Code"><i class="devicon-vscode-plain" aria-hidden="true"></i><span>VS Code</span></div><div class="tile-ico" title="Android Studio"><i class="devicon-androidstudio-plain" aria-hidden="true"></i><span>Android Studio</span></div></div></div><div class="skill reveal"><h3>Core CS</h3><p class="line">The fundamentals under everything else.</p><div class="tiles"><div class="tile-ico" title="DSA"><i class="fa-solid fa-sitemap" aria-hidden="true"></i><span>DSA</span></div><div class="tile-ico" title="OOP"><i class="fa-solid fa-cubes" aria-hidden="true"></i><span>OOP</span></div><div class="tile-ico" title="Problem Solving"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Problem Solving</span></div><div class="tile-ico" title="SDLC"><i class="fa-solid fa-arrows-spin" aria-hidden="true"></i><span>SDLC</span></div></div></div>
         </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects">
-        <h2 class="title">Projects</h2>
-        <div class="bento">
-<article class="tile p-big">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">AI / NLP</span>
+        <h2 class="title reveal">Projects</h2>
+        <div class="grid">
+            
+            <article class="card reveal featured">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></span>
+                    <span class="kind">AI / NLP</span>
                 </div>
                 <img class="shot" src="{% static 'images/resumematch.png' %}" alt="ResumeMatch AI input and scan output screen" loading="lazy">
-                <h3 class="poppins">ResumeMatch AI</h3>
-                <p class="t-white poppins">Matches a resume to a job description, with a semantic score, per-section breakdown and skills gap analysis.</p>
-                <ul class="tags">
-                    <li>FastAPI</li><li>Sentence-Transformers</li><li>SQLAlchemy</li><li>Docker</li><li>JavaScript</li><li>Chart.js</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://github.com/Kavyabansal01/ResumeMatch.ai" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
-                    <a href="https://resumematch-ai-1-dpvz.onrender.com/" target="_blank" rel="noopener" class="btn live poppins"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                </div>
+                <h3>ResumeMatch AI</h3>
+                <p>Matches a resume to a job description, with a semantic score, per-section breakdown and skills gap analysis.</p>
+                <ul class="tags"><li>FastAPI</li><li>Sentence-Transformers</li><li>SQLAlchemy</li><li>Docker</li><li>JavaScript</li><li>Chart.js</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/ResumeMatch.ai" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a class="btn sm" href="https://resumematch-ai-1-dpvz.onrender.com/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a></div>
             </article>
-<article class="tile p-mid">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-baseball-bat-ball" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">Machine Learning</span>
+            <article class="card reveal ">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-baseball-bat-ball" aria-hidden="true"></i></span>
+                    <span class="kind">Machine Learning</span>
                 </div>
-                <h3 class="poppins">IPL Prediction &amp; Player Analyser</h3>
-                <p class="t-white poppins">A Streamlit dashboard to analyse player form, compare players and predict match winners. Random Forest model with 78% accuracy, using 15+ features from 8000+ match records.</p>
-                <ul class="tags">
-                    <li>Python</li><li>Streamlit</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://github.com/Kavyabansal01/IPL-Prediction-and-Player-performance-Analyser" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
-                    <a href="https://ipl-prediction-and-player-performance-analyser-vsfrhbpc36muotr.streamlit.app/" target="_blank" rel="noopener" class="btn live poppins"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                </div>
+                
+                <h3>IPL Prediction &amp; Player Analyser</h3>
+                <p>A Streamlit dashboard to analyse player form, compare players and predict match winners. Random Forest model with 78% accuracy, using 15+ features from 8000+ match records.</p>
+                <ul class="tags"><li>Python</li><li>Streamlit</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/IPL-Prediction-and-Player-performance-Analyser" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a class="btn sm" href="https://ipl-prediction-and-player-performance-analyser-vsfrhbpc36muotr.streamlit.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a></div>
             </article>
-<article class="tile p-mid">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">Full Stack</span>
+            <article class="card reveal ">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
+                    <span class="kind">Full Stack</span>
                 </div>
-                <h3 class="poppins">Instant Mechanic Dashboard</h3>
-                <p class="t-white poppins">A vehicle service operations dashboard with real-time job updates, analytics charts and a searchable bookings table.</p>
-                <ul class="tags">
-                    <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Express</li><li>SQLite</li><li>Recharts</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://github.com/Kavyabansal01/instant-mechanic-live-dashboard" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
-                    <a href="https://instant-mechanic-live-dashboard-kappa.vercel.app/" target="_blank" rel="noopener" class="btn live poppins"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                </div>
+                
+                <h3>Instant Mechanic Dashboard</h3>
+                <p>A vehicle service operations dashboard with real-time job updates, analytics charts and a searchable bookings table.</p>
+                <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Express</li><li>SQLite</li><li>Recharts</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/instant-mechanic-live-dashboard" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a class="btn sm" href="https://instant-mechanic-live-dashboard-kappa.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a></div>
             </article>
-<article class="tile p-small">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">Data Analysis</span>
+            <article class="card reveal ">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+                    <span class="kind">Data Analysis</span>
                 </div>
-                <h3 class="poppins">Crypto Sentiment Analysis</h3>
-                <p class="t-white poppins">Studies how trader behaviour and profitability change with the Fear &amp; Greed Index, using KMeans to group traders.</p>
-                <ul class="tags">
-                    <li>Python</li><li>Pandas</li><li>Scikit-learn</li><li>Streamlit</li><li>Plotly</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://github.com/Kavyabansal01/crypto-sentiment-analysis" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
-                </div>
+                
+                <h3>Crypto Sentiment Analysis</h3>
+                <p>Studies how trader behaviour and profitability change with the Fear &amp; Greed Index, using KMeans to group traders.</p>
+                <ul class="tags"><li>Python</li><li>Pandas</li><li>Scikit-learn</li><li>Streamlit</li><li>Plotly</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/crypto-sentiment-analysis" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
             </article>
-<article class="tile p-small">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">EdTech</span>
+            <article class="card reveal ">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                    <span class="kind">EdTech</span>
                 </div>
-                <h3 class="poppins">Solvix</h3>
-                <p class="t-white poppins">An AI-assisted adaptive learning platform for GATE CS preparation, with practice, doubt solving and a leaderboard.</p>
-                <ul class="tags">
-                    <li>Flutter</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>FastAPI</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://github.com/pranjals2004/solvix" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
-                </div>
+                
+                <h3>Solvix</h3>
+                <p>An AI-assisted adaptive learning platform for GATE CS preparation, with practice, doubt solving and a leaderboard.</p>
+                <ul class="tags"><li>Flutter</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>FastAPI</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/pranjals2004/solvix" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
             </article>
-<article class="tile p-small">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-droplet" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">Front End</span>
+            <article class="card reveal ">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-droplet" aria-hidden="true"></i></span>
+                    <span class="kind">Front End</span>
                 </div>
-                <h3 class="poppins">RaktSetu</h3>
-                <p class="t-white poppins">A website concept connecting blood donors and recipients, with registration, donation and emergency alert pages.</p>
-                <ul class="tags">
-                    <li>HTML</li><li>CSS</li><li>JavaScript</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://github.com/Kavyabansal01/RaktSetu" target="_blank" rel="noopener" class="btn poppins"><i class="fa-brands fa-github"></i> GitHub</a>
-                </div>
+                
+                <h3>RaktSetu</h3>
+                <p>A website concept connecting blood donors and recipients, with registration, donation and emergency alert pages.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/RaktSetu" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
             </article>
-<article class="tile p-small">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></span>
-                    <span class="project-type">Mobile · Rebuilding</span>
+            <article class="card reveal ">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></span>
+                    <span class="kind">Mobile · Rebuilding</span>
                 </div>
+                
                 <h3>SachaHisaab</h3>
                 <p>An offline-first ledger app concept for shopkeepers and freelancers, now being rebuilt in React Native.</p>
                 <ul class="tags"><li>React Native</li><li>SQLite</li></ul>
-                <div class="buttons"><a href="https://github.com/Kavyabansal01/SachaHisaab" target="_blank" rel="noopener" class="btn"><i class="fa-brands fa-github"></i> GitHub</a></div>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/SachaHisaab" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
             </article>
-
-<article class="tile p-small p-fill">
-                <div class="project-head">
-                    <span class="project-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span>
-                    <span class="project-type poppins">Web</span>
+            <article class="card reveal wide">
+                <div class="card-head">
+                    <span class="icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span>
+                    <span class="kind">Web</span>
                 </div>
-                <h3 class="poppins">My Portfolio</h3>
-                <p class="t-white poppins">This portfolio website, showcasing my skills and projects in a clean, minimal design.</p>
-                <ul class="tags">
-                    <li>Django</li><li>HTML</li><li>CSS</li>
-                </ul>
+                
+                <h3>This Portfolio</h3>
+                <p>The site you are on: a Django project served with Gunicorn and WhiteNoise, deployed on Render, with a contact form that emails me.</p>
+                <ul class="tags"><li>Django</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Render</li></ul>
+                <div class="links"><a class="btn sm outline" href="https://github.com/Kavyabansal01/Portfolio" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
             </article>
         </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact">
-        <h2 class="title">Contact Me</h2>
-        <div class="bento">
-            <div class="tile w2">
-                <h3>Let's work together</h3>
-                <p>Send a message with the form, or reach me on <a class="inline" href="https://www.linkedin.com/in/kavya-bansal-3469b9337/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-            </div>
-            <div class="tile w4">
-                <form method="post" action="https://formspree.io/f/meakjrlk">
-                    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <div class="name form-div">
-                        <input type="text" name="name" class="poppins" placeholder="Enter Your Name" aria-label="Your name" autocomplete="name" required>
-                    </div>
-                    <div class="email form-div">
-                        <input type="email" name="email" class="poppins" placeholder="Enter Your Email" aria-label="Your email" autocomplete="email" required>
-                    </div>
-                    <div class="phone form-div">
-                        <input type="tel" name="number" class="poppins" placeholder="Enter Your Phone (optional)" aria-label="Your phone" autocomplete="tel">
-                    </div>
-                    <div class="textarea form-div">
-                        <textarea name="content" id="textarea" cols="30" rows="8" class="poppins" placeholder="Enter Message" aria-label="Your message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn poppins" id="submit">Send</button>
-                </form>
-            </div>
+        <h2 class="title reveal">Contact</h2>
+        <div class="panel contact-card reveal">
+            <h3 class="big">Get in touch</h3>
+            <p class="muted">Have an opportunity or a question? Send a message here, or find me on <a class="inline" href="https://www.linkedin.com/in/kavya-bansal-3469b9337/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+            <form method="post" action="https://formspree.io/f/meakjrlk">
+                <input type="hidden" name="_subject" value="New message from my portfolio">
+                <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="row">
+                    <input type="text" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name" required>
+                    <input type="email" name="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required>
+                </div>
+                <input type="tel" name="number" placeholder="Phone (optional)" aria-label="Your phone" autocomplete="tel">
+                <textarea name="content" rows="6" placeholder="Your message" aria-label="Your message" required></textarea>
+                <button type="submit" class="btn">Send message</button>
+            </form>
         </div>
     </section>
+
+    <div class="glow" aria-hidden="true"></div>
+    <footer>&copy; 2026 Kavya Bansal · Built with Django</footer>
 </main>
 
-<footer>&copy; 2026 Kavya Bansal</footer>
+<!-- Floating bar -->
+<nav class="dock" aria-label="Quick links">
+    <a href="#home" aria-label="Home" title="Home"><i class="fa-solid fa-house" aria-hidden="true"></i></a>
+    <a href="#projects" aria-label="Projects" title="Projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></a>
+    <a href="{% static 'pdf/Kavya_Bansal_Resume.pdf' %}" target="_blank" rel="noopener" aria-label="Resume" title="Resume"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="https://github.com/Kavyabansal01" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+    <a href="https://www.linkedin.com/in/kavya-bansal-3469b9337/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+    <a href="https://leetcode.com/u/kavyabansal01/" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode"><i class="fa-solid fa-code" aria-hidden="true"></i></a>
+    <a href="#contact" aria-label="Contact" title="Contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" id="theme" aria-label="Switch light or dark mode" title="Light / dark"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
+</nav>
+
+<script>
+    document.getElementById('theme').addEventListener('click', function () {
+        var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = next;
+        try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+
+    var glow = document.querySelector('.glow');
+    if (glow && window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.addEventListener('pointermove', function (e) {
+            glow.style.opacity = 1;
+            glow.style.transform = 'translate(' + (e.clientX - 150) + 'px,' + (e.clientY - 150) + 'px)';
+        });
+    }
+
+    var items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+            });
+        }, { threshold: 0.12 });
+        items.forEach(function (el) { io.observe(el); });
+    } else {
+        items.forEach(function (el) { el.classList.add('in'); });
+    }
+</script>
 </body>
 
 </html>
